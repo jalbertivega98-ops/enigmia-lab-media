@@ -1,0 +1,24 @@
+name: fetch-voices
+on:
+  push:
+    branches: [claude/project-thread-l1qj1e]
+    paths: ['.github/workflows/fetch-voices.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-l1qj1e
+          sparse-checkout: .github
+      - run: |
+          mkdir -p voces
+          curl -fsSL -o voces/vo_perromayor.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/bDjNKG1OjrOyBwZrnjfJ/zSw2B2e9PA18JR6ADX3D/content.mp3?Expires=1796166000&KeyName=assets-cdn-key-1&Signature=pa7Wc_2M_zUBq1Cqr2AEkBPl5z4='
+          ls -l voces
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add --sparse voces
+          git commit -m "Voz perro mayor"
+          git push
