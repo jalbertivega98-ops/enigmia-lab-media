@@ -1,7 +1,7 @@
 name: fetch-voices
 on:
   push:
-    branches: [claude/project-thread-ri4ilo]
+    branches: [claude/project-thread-qqvuug]
     paths: ['.github/workflows/fetch-voices.yml']
 permissions:
   contents: write
@@ -11,27 +11,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: claude/project-thread-ri4ilo
+          ref: claude/project-thread-qqvuug
           sparse-checkout: .github
       - run: |
           mkdir -p voces
-          curl -fsSL -o voces/vo_abdominales.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/8yqGmONhv89Kdqa9eXKJ/iiOh19KnqFAQwiDpGMEq/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=Vz7Nzn2WV07sBqzxXFWRl4Zagfg='
-          curl -fsSL -o voces/vo_flato.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/3pIZzwYIi295IxdhwPZ7/8w2qATZSrCUt8MmdIANo/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=_sia6ZxdutRzOTme4M7Hg4Tkadg='
-          curl -fsSL -o voces/vo_calambres.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/dQOgygkxsfLmWW6yUHU3/3AhCcQvypMlzYgc2mz22/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=Wsc5TU6lnV9gIUkyHGNiIPI0u_g='
-          curl -fsSL -o voces/vo_nudillos.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/4GbrT7Gvoi5ADU5s7rMU/q5Q58RvwBluB2JnLLWuk/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=YbTp6KSK9294NhkBP-1smPil7kY='
-          curl -fsSL -o voces/vo_ayunas.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/4YckRWhvL5fYd75sCu4o/l9tLYOQJaBjlG0RcSbN1/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=V1pSA-a4zdBijmWFuqGh4L6ywGY='
-          curl -fsSL -o voces/vo_parecido.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/EizNiTgBqMzXAdfyQwmJ/W42M48qb3ZLEou8hQ3En/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=-h21KdKPzgrtNgfbNpjCjrJ0PVk='
-          curl -fsSL -o voces/vo_loteria.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/Q5Cc3TiEkljSHoQIgP9y/qtfTujuHWiSU59lfTM5A/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=_5gGAYDxEYpdynCHK1-8rBrEeNo='
-          curl -fsSL -o voces/vo_reyes.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/ltBSn0ma7im1zGPuv4mq/UjFp7cEVIloQ5wWcSpaO/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=OHnWQ7HeS0BNcCNS6_8gueBvB-M='
-          curl -fsSL -o voces/vo_uvasnochevieja.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/ya26uNAl2wfqGdGh9IUG/cv6DfjKikfFuLb2rkAqQ/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=J-tclvzGG5WomKCfL3sAhw-vS6k='
-          curl -fsSL -o voces/vo_cama.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/1WjhjiHAqHzRQ3tHEyCo/1xljlLiJ5ClMmF8Xv6WF/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=EQ-6wDyN7ttDc2my0UCkhDwf_gM='
-          curl -fsSL -o voces/vo_palomitas.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/hGeMBDpplkSEm5Ekueei/5CAgtpm32V0XPfBnx26r/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=6su3Rcx0p7MW4LfC0BYT3_XFqp8='
-          curl -fsSL -o voces/vo_lame.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/AJ6J3bn85Sl3q7TBBAnq/IQlh5Kgy9Thdh8GmWf4W/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=gncp5f5gvmBncJK9rPFVrZsU23g='
-          curl -fsSL -o voces/vo_bano.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/UuH7fz0Ev2MRlYIhbElD/IrHHmGY0Npm5M5Wdjfjt/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=l8QI6qFZpEpVYe4-GXDX9ld_z4Q='
-          curl -fsSL -o voces/vo_petardos.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/mGPOme6GAZYcc8mvtyT5/LXcitgqJCn9r7KAvnElY/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=GrvpDk5aSbCUkj0YgZLhmEw4IrA='
+          curl -fsSL -o voces/vo_notamal.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/YesJ5lHwKCFpRS6LRiTj/95VjXXnWK6AIblG4lqvE/content.mp3?Expires=1796342400&KeyName=assets-cdn-key-1&Signature=X1ItzleghxTwXqHs4rMTXnC7LSM='
           ls -l voces
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add --sparse voces
-          git commit -m "Voces lote 4"
+          git commit -m "Voz notamal"
           git push
