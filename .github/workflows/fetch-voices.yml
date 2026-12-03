@@ -15,16 +15,13 @@ jobs:
           sparse-checkout: .github
       - run: |
           mkdir -p voces
-          curl -fsSL -o voces/vo_edad.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/CXvKzumd6QDbVwnJ5T8r/iGYwA87JuaZMKP63g4ir/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=YcPkNxM3jEfaBv9wtYECbIho4cE='
-          curl -fsSL -o voces/vo_color.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/i8VeyydZy6GFGvvQIZuv/rUqAnouqX85bQuZ7T15M/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=eoIs9D3HGpIz0SGeuX0UwrRGrsk='
-          curl -fsSL -o voces/vo_uvas.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/T0rlvzJP9xTvqY649Jsq/J9TasHHHsTw82QcV49ST/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=vnxsUx2wdF9TlOEt62Bw5Uc2Smw='
-          curl -fsSL -o voces/vo_hierba.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/s20AGWePhU7yFpwaxCeh/bpuFEOTXeaIxlEzdftRB/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=XcCWjQtxbsYtiiavK7Lb1tmSFXQ='
-          curl -fsSL -o voces/vo_nariz.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/XSMcatoNygH8HvzDU7Y0/ZUBenkeSy6fsxsAFLILO/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=GPh0YJ2fzIgy8hIkc3dAh-A3DGg='
-          curl -fsSL -o voces/vo_bostezo.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/JhmNZBwMcixeju9FvNIo/icalt6EaP7xvF2gWsrNB/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=g7SKSN9WpTBcaByDUZ5X3Rt9WG0='
-          curl -fsSL -o voces/vo_vozbebe.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/v9enuNRhJA92OQIF9bCc/CXNfLErcp6NXkz3IKZdn/content.mp3?Expires=1796324400&KeyName=assets-cdn-key-1&Signature=FpmC0RAyC7PMhxH3M9UUvCsecB4='
+          curl -fsSL -o voces/vo_caida.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/6MycIUSJEL6sErJVMo6s/qYShQh6zQiftYPXVfqUT/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=39q_rQOH8cGTJ6Y78xnA2cDxsCY='
+          curl -fsSL -o voces/vo_kilos.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/ENBXpJWzPf28GNXaWRa0/WAU1HmML1oHarhqcConu/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=x9zTA_fGuLkBqYguufvG0GyPOYc='
+          curl -fsSL -o voces/vo_bachata.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/Hgw47GvAd94DRtHslNr0/44HmMcuTuCUa67jzK5I1/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=CA2ReqyqZsgiUuw-qC7tewkNOgI='
+          curl -fsSL -o voces/vo_parejas.mp3 'https://elevenlabsusercontent.com/database/workspace/0cd299de1a284bdc9eef2184a266d132/content_generation/kWTwjpWAZAVNVBJkU8Sm/nkYMwZzl0K3tibdqDN5y/content.mp3?Expires=1796328000&KeyName=assets-cdn-key-1&Signature=5pZWVvb9-FL2FImuXA8fiZbGueY='
           ls -l voces
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add --sparse voces
-          git commit -m "Voces lote 2 (perros)"
+          git commit -m "Voces lote 3"
           git push
